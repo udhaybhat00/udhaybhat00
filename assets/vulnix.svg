@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="238" viewBox="0 0 590 238">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#faf8f3}
+.m{font-family:Menlo,Consolas,monospace;letter-spacing:2px;font-size:17px;fill:#cdcdd2}
+@media(prefers-reduced-motion:no-preference){
+.spin{animation:spin 48s linear infinite;transform-origin:937px 202px}
+.trace{animation:trace 7s linear infinite}
+.signal{animation:signal 3s ease-in-out infinite}
+.scan{animation:scan 5s ease-in-out infinite alternate}
+.float{animation:float 5s ease-in-out infinite alternate}
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes trace{to{stroke-dashoffset:-460}}
+@keyframes signal{50%{opacity:.35}}
+@keyframes scan{to{transform:translateY(98px)}}
+@keyframes float{to{transform:translate(5px,-7px)}}
+</style>
+<defs>
+<radialGradient id="light"><stop stop-color="#ff5024" stop-opacity=".21"/><stop offset="1" stop-color="#fd572f" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".15"/></pattern>
+<linearGradient id="hot" x2="1" y2="1"><stop stop-color="#ffe3a7"/><stop offset=".38" stop-color="#ff8850"/><stop offset="1" stop-color="#fa3920"/></linearGradient>
+</defs>
+<rect width="100%" height="100%" rx="24" fill="#101115"/>
+<rect width="590" height="238" rx="24" fill="url(#grid)"/>
+<circle cx="460" cy="120" r="194" fill="url(#light)"/>
+<text x="32" y="48" class="m" style="fill:#ff9569">02 / PRIVATE</text>
+<text x="29" y="141" font-size="68" letter-spacing="-3" font-weight="bold">Vulnix</text>
+<text x="33" y="189" class="m">SECURITY TESTING</text>
+<g fill="none" stroke="url(#hot)" stroke-width="2">
+<circle cx="434" cy="119" r="93" stroke-dasharray="2 8" opacity=".5"/>
+<path d="M434 39Q460 57 501 63V110Q501 161 434 201Q367 161 367 110V63Q408 57 434 39Z" fill="#301d1a"/>
+<path d="M434 58 484 76V110Q484 148 434 181Q384 148 384 110V76Z" fill="#16161a"/>
+<path d="m410 115 17 17 32-36" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="scan"><path d="M344 70h180" stroke="#ffa070" stroke-width="8" opacity=".18"/><path d="M344 70h180" stroke="#ffbd91"/></g>
+</g></svg>

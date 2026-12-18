@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="238" viewBox="0 0 590 238">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#faf8f3}
+.m{font-family:Menlo,Consolas,monospace;letter-spacing:2px;font-size:17px;fill:#cdcdd2}
+@media(prefers-reduced-motion:no-preference){
+.spin{animation:spin 48s linear infinite;transform-origin:937px 202px}
+.trace{animation:trace 7s linear infinite}
+.signal{animation:signal 3s ease-in-out infinite}
+.scan{animation:scan 5s ease-in-out infinite alternate}
+.float{animation:float 5s ease-in-out infinite alternate}
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes trace{to{stroke-dashoffset:-460}}
+@keyframes signal{50%{opacity:.35}}
+@keyframes scan{to{transform:translateY(98px)}}
+@keyframes float{to{transform:translate(5px,-7px)}}
+</style>
+<defs>
+<radialGradient id="light"><stop stop-color="#ff5024" stop-opacity=".21"/><stop offset="1" stop-color="#fd572f" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".15"/></pattern>
+<linearGradient id="hot" x2="1" y2="1"><stop stop-color="#ffe3a7"/><stop offset=".38" stop-color="#ff8850"/><stop offset="1" stop-color="#fa3920"/></linearGradient>
+</defs>
+<rect width="100%" height="100%" rx="24" fill="#101115"/>
+<rect width="590" height="238" rx="24" fill="url(#grid)"/>
+<circle cx="460" cy="120" r="194" fill="url(#light)"/>
+<text x="32" y="48" class="m" style="fill:#ff9569">01 / PRIVATE</text>
+<text x="29" y="141" font-size="68" letter-spacing="-3" font-weight="bold">Flit</text>
+<text x="33" y="189" class="m">AI CODE EDITOR</text>
+<g class="float" transform="translate(0 0)">
+<g transform="translate(342 65) skewY(-12)">
+<rect x="-23" y="21" width="179" height="126" rx="13" fill="#211819" stroke="#894536"/>
+<rect x="-12" y="11" width="179" height="126" rx="13" fill="#321e19" stroke="#cc603d"/>
+<rect width="179" height="126" rx="13" fill="#16161a" stroke="url(#hot)" stroke-width="2"/>
+<path d="M1 28H178" stroke="#473836"/>
+<path d="M15 15h16" stroke="#ff8855" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 7"/>
+<path d="m65 57-24 20 24 20m48-40 24 20-24 20M99 48 79 106" fill="none" stroke="url(#hot)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect class="trace" width="179" height="126" rx="13" fill="none" stroke="#ffe5b9" stroke-dasharray="55 405" stroke-width="2"/>
+</g></g></svg>
