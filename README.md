@@ -1,37 +1,22 @@
-<img src="./assets/intro.svg" width="100%" alt="Udhay Bhat · Cybersecurity and AI engineering · Open to internships">
+<img src="./assets/intro.svg" width="100%" alt="Udhay Bhat · Open to full-time roles and internships">
 
 <div align="center">
 
-[![RedHat Squad](https://img.shields.io/badge/RedHat%20Squad-CC4324?style=for-the-badge)](#leadership--community)
-[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/udhaybhat)
-[![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udhaybhat00@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/udhaybhat00)
-[![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=udhaybhat00.udhaybhat00&right_color=brightgreen)](https://github.com/udhaybhat00)
+**AI Security Engineer · Cybersecurity Researcher · Software Developer**
+
+Building intelligent developer tools, security platforms and privacy-first AI systems.
+
+
+[![RedHat Squad](https://img.shields.io/badge/RedHat%20Squad-CC4324?style=for-the-badge)](#leadership--community) [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/udhaybhat) [![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udhaybhat00@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/udhaybhat00) [![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=udhaybhat00.udhaybhat00&right_color=brightgreen)](https://github.com/udhaybhat00)
 
 </div>
-
-I build tools for developers and security teams. Right now, I’m working on **Flit**, an AI code editor, and **Vulnix**, a platform for reviewing security findings.
-
-I’m studying Computer Science and Engineering with a focus on cybersecurity at **SVCE, Bengaluru**. I’m looking for internships in **cloud security, SOC operations, or DevSecOps** and welcome security research collaborations.
 
 ## Featured work
 
 <p align="center">
-  <img src="./assets/flit.svg" width="49%" alt="Flit · AI code editor · Private repository">
-  <img src="./assets/vulnix.svg" width="49%" alt="Vulnix · Security testing · Private repository">
+  <img src="./assets/flit.svg" width="334" alt="Flit · Private AI code editor with local and cloud models. FreeHand lets you control desktop apps by voice or text.">
+  <img src="./assets/vulnix.svg" width="334" alt="Vulnix · Private security platform. Eight scanners check findings against evidence and produce reports with CVSS scores.">
 </p>
-
-### Flit · AI code editor
-
-Flit brings local and cloud models into one editor. Its floating assistant, **FreeHand**, lets you ask about what’s on your screen and control desktop apps by voice or text. You can keep it in view-only mode, review each action, or allow a limited set of actions automatically.
-
-**Built with** TypeScript, Electron, React, and Rust.
-
-### Vulnix · Security assessment platform
-
-Vulnix runs eight scanners in parallel, checks findings against evidence, and applies consistent CVSS v3.1 scores. It turns the results into plain-language PDF reports that teams can review inside their own network.
-
-**Focus** Self-hosted assessments, finding verification, and risk reporting.
 
 ## Public projects
 
@@ -90,21 +75,24 @@ Vulnix runs eight scanners in parallel, checks findings against evidence, and ap
   <img height="25" alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white">
 </p>
 
-## Experience & education
+## Experience
 
 | Role | Organization | Dates |
 | :--- | :--- | :--- |
 | Web Development Intern | Sri Venkateshwara College of Engineering | Dec 2024 – Nov 2025 |
 | Cybersecurity Intern | The Red Users | Dec 2024 |
 
-**B.E. in Computer Science & Engineering (Cybersecurity)**<br>
-Sri Venkateshwara College of Engineering, Bengaluru · VTU · 8.1/10 CGPA · Expected May 2027
+### Education
+
+**B.E. Computer Science & Engineering** · Cybersecurity<br>
+Sri Venkateshwara College of Engineering, Bengaluru (VTU)<br>
+**8.1/10** CGPA · Expected May 2027
 
 ### Leadership & community
 
-- Co-founded **RedHat Squad** and grew it to **300+ members**. As co-president and webmaster, I led technical workshops.
-- Led a **six-person team** at the Smart India Hackathon and placed in the top two.
-- Served as **webmaster and treasurer** for the IEEE Student Branch at SVCE, supporting conferences and technical events.
+- **RedHat Squad** — Co-founded a 300+ member community and led workshops.
+- **Smart India Hackathon** — Led a six-person team to a top-two finish.
+- **IEEE SVCE** — Webmaster and treasurer for the student branch.
 
 <details>
 <summary><strong>Certifications, courses & competitions</strong></summary>

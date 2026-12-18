@@ -26,10 +26,9 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#faf8f3}
 <path d="M666 42h14m-7-7v14m464-7h14m-7-7v14M666 362h14m-7-7v14m464-7h14m-7-7v14" stroke="#b7b5b4"/>
 <g transform="translate(56 52)" fill="#ff7548"><path d="M0 24 12 0h9L9 24zm15 0L27 0h9L24 24z"/></g>
 <text x="109" y="71" class="m">UDHAYBHAT00</text>
-<text x="50" y="201" font-size="100" font-weight="700" letter-spacing="-4">Udhay Bhat<tspan fill="#ff734b">.</tspan></text>
-<text x="57" y="253" font-size="30" letter-spacing="-.65">Cybersecurity &amp; AI engineering</text>
-<circle class="signal" cx="65" cy="339" r="6" fill="#ff8053"/>
-<text x="86" y="345" class="m">OPEN TO INTERNSHIPS</text>
+<text x="50" y="220" font-size="106" font-weight="700" letter-spacing="-4">Udhay Bhat<tspan fill="#ff734b">.</tspan></text>
+<circle class="signal" cx="65" cy="289" r="6" fill="#ff8053"/>
+<text x="86" y="295" class="m">OPEN TO FULL-TIME ROLES &amp; INTERNSHIPS</text>
 <g class="spin" fill="#130f12" stroke-width="1.45">
 <ellipse transform="translate(986.6 295.5) rotate(397.1)" rx="39.0" ry="17.4" stroke="#7f251f"/>
 <ellipse transform="translate(993.2 112.4) rotate(637.1)" rx="39.0" ry="17.4" stroke="#7f251f"/>
