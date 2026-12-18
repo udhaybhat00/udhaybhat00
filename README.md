@@ -1,4 +1,4 @@
-<img src="./assets/intro.svg" width="100%" alt="Udhay Bhat · Open to full-time roles and internships">
+<img src="./assets/intro.svg" width="100%" alt="Udhay Bhat · Cybersecurity × AI · Software Developer · Open to full-time roles and internships">
 
 <div align="center">
 
